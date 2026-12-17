@@ -1,9 +1,8 @@
 # Robot Bake — 1 proud robot, 1 lopsided loaf, 18 flour clusters, 5 sparkles
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-![License](https://img.shields.io/github/license/kampungamanah/robot-bake-b24)
-![Last commit](https://img.shields.io/github/last-commit/kampungamanah/robot-bake-b24)
-![Repo size](https://img.shields.io/github/repo-size/kampungamanah/robot-bake-b24)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/kampungamanah/robot-bake-b24/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/kampungamanah/robot-bake-b24/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
 A single deterministic picture, drawn entirely by code: a tiny, earnest
 kitchen robot — flour on its chef hat, its cheek, its arms and its apron —
